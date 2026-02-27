@@ -1,14 +1,14 @@
 import express from 'express';
 import cors from 'cors';
 import dotenv from 'dotenv';
-import eventsRouter from '../routes/events.js';
-import instituteDetailsRouter from '../routes/instituteDetailsRouter.js';
+import eventsRouter from './routes/events.js';
+import instituteDetailsRouter from './routes/institute.routes.js';
 import * as path from 'node:path';
 import clerkWebhook from '../api/webhooks/clerk.js';
-import meRouter from '../routes/me.js';
-import securityRouter from '../routes/security.js';
-import adminRouter from '../routes/admin.js';
-import logoutRouter from '../routes/logout.js';
+import meRouter from './routes/me.js';
+import securityRouter from './routes/security.js';
+import adminRouter from './routes/admin.routes.js';
+import logoutRouter from './routes/logout.js';
 
 dotenv.config();
 

@@ -1,6 +1,6 @@
 import express from 'express';
-import prisma from '../lib/prisma.js';
-import {authMiddleware} from './middleware.js';
+import prisma from '../../lib/prisma.js';
+import {authMiddleware} from '../middlewares/auth.middleware.js';
 
 const router = express.Router();
 
