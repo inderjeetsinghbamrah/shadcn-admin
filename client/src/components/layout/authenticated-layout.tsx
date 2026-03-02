@@ -6,6 +6,8 @@ import { SearchProvider } from '@/context/search-provider'
 import { SidebarInset, SidebarProvider } from '@/components/ui/sidebar'
 import { AppSidebar } from '@/components/layout/app-sidebar'
 import { SkipToMain } from '@/components/skip-to-main'
+import {useUserContext} from "@/context/user-context"
+import { Settings } from '@/features/settings'
 
 type AuthenticatedLayoutProps = {
   children?: React.ReactNode
@@ -13,6 +15,14 @@ type AuthenticatedLayoutProps = {
 
 export function AuthenticatedLayout({ children }: AuthenticatedLayoutProps) {
   const defaultOpen = getCookie('sidebar_state') !== 'false'
+  const {forcePassword, forceProfile} = useUserContext()
+
+  const renderContent = () => {
+    if (forcePassword) return "Change Password"
+    if (forceProfile) return <Settings forceTab="profile" restricted />
+    return children ?? <Outlet />
+
+  }
   return (
     <SearchProvider>
       <LayoutProvider>
@@ -33,7 +43,7 @@ export function AuthenticatedLayout({ children }: AuthenticatedLayoutProps) {
               'peer-data-[variant=inset]:has-data-[layout=fixed]:h-[calc(100svh-(var(--spacing)*4))]'
             )}
           >
-            {children ?? <Outlet />}
+            {renderContent()}
           </SidebarInset>
         </SidebarProvider>
       </LayoutProvider>

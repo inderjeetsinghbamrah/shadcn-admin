@@ -10,7 +10,7 @@ import { sidebarData } from './data/sidebar-data'
 import { NavGroup } from './nav-group'
 import { NavUser } from './nav-user'
 import { TeamSwitcher } from './team-switcher'
-import { useUserContext } from '@/admin/lib/user-context'
+import { useUserContext } from '@/context/user-context.tsx'
 
 export function AppSidebar() {
   const { collapsible, variant } = useLayout()

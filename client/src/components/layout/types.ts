@@ -1,5 +1,5 @@
 import { type LinkProps } from '@tanstack/react-router'
-import { Role } from '@/admin/lib/roles'
+import { type Role } from '@/admin/lib/roles'
 
 type User = {
   name: string

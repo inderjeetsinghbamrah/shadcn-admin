@@ -27,7 +27,7 @@ import {
   useSidebar,
 } from '@/components/ui/sidebar'
 import { SignOutDialog } from '@/components/sign-out-dialog'
-import { useUserContext } from '@/admin/lib/user-context.tsx'
+import { useUserContext } from '@/context/user-context.tsx'
 
 export function NavUser() {
   const { user } = useUser()

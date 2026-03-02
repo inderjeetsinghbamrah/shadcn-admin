@@ -2,11 +2,11 @@ import { createContext, useContext, useEffect, useState } from 'react';
 // eslint-disable-next-line no-duplicate-imports
 import type { ReactNode } from 'react';
 import { useAuth, useClerk } from '@clerk/clerk-react';
-import api from '../../../lib/axios';
+import api from '../../lib/axios.ts';
 import axios from 'axios';
 // eslint-disable-next-line no-duplicate-imports
 import type { AxiosError } from 'axios';
-import type { Role } from './roles';
+import type { Role } from '../admin/lib/roles.ts';
 
 interface UserState {
   loading: boolean;

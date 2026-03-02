@@ -59,7 +59,7 @@ export function Dashboard() {
           </div>
           <TabsContent value='overview' className='space-y-4'>
             <div className='grid gap-4 sm:grid-cols-2 lg:grid-cols-4'>
-              <Card>
+              <Card className='border-l-4 border-l-primary'>
                 <CardHeader className='flex flex-row items-center justify-between space-y-0 pb-2'>
                   <CardTitle className='text-sm font-medium'>
                     Total Revenue
@@ -72,19 +72,19 @@ export function Dashboard() {
                     strokeLinecap='round'
                     strokeLinejoin='round'
                     strokeWidth='2'
-                    className='h-4 w-4 text-muted-foreground'
+                    className='h-4 w-4 text-primary'
                   >
                     <path d='M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6' />
                   </svg>
                 </CardHeader>
                 <CardContent>
-                  <div className='text-2xl font-bold'>$45,231.89</div>
+                  <div className='text-2xl font-bold text-primary'>$45,231.89</div>
                   <p className='text-xs text-muted-foreground'>
                     +20.1% from last month
                   </p>
                 </CardContent>
               </Card>
-              <Card>
+              <Card className='border-l-4 border-l-secondary'>
                 <CardHeader className='flex flex-row items-center justify-between space-y-0 pb-2'>
                   <CardTitle className='text-sm font-medium'>
                     Subscriptions
@@ -97,7 +97,7 @@ export function Dashboard() {
                     strokeLinecap='round'
                     strokeLinejoin='round'
                     strokeWidth='2'
-                    className='h-4 w-4 text-muted-foreground'
+                    className='h-4 w-4 text-secondary'
                   >
                     <path d='M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2' />
                     <circle cx='9' cy='7' r='4' />
@@ -105,13 +105,13 @@ export function Dashboard() {
                   </svg>
                 </CardHeader>
                 <CardContent>
-                  <div className='text-2xl font-bold'>+2350</div>
+                  <div className='text-2xl font-bold text-secondary'>+2350</div>
                   <p className='text-xs text-muted-foreground'>
                     +180.1% from last month
                   </p>
                 </CardContent>
               </Card>
-              <Card>
+              <Card className='border-l-4 border-l-accent'>
                 <CardHeader className='flex flex-row items-center justify-between space-y-0 pb-2'>
                   <CardTitle className='text-sm font-medium'>Sales</CardTitle>
                   <svg
@@ -122,20 +122,20 @@ export function Dashboard() {
                     strokeLinecap='round'
                     strokeLinejoin='round'
                     strokeWidth='2'
-                    className='h-4 w-4 text-muted-foreground'
+                    className='h-4 w-4 text-accent'
                   >
                     <rect width='20' height='14' x='2' y='5' rx='2' />
                     <path d='M2 10h20' />
                   </svg>
                 </CardHeader>
                 <CardContent>
-                  <div className='text-2xl font-bold'>+12,234</div>
+                  <div className='text-2xl font-bold text-accent'>+12,234</div>
                   <p className='text-xs text-muted-foreground'>
                     +19% from last month
                   </p>
                 </CardContent>
               </Card>
-              <Card>
+              <Card className='border-l-4 border-l-primary'>
                 <CardHeader className='flex flex-row items-center justify-between space-y-0 pb-2'>
                   <CardTitle className='text-sm font-medium'>
                     Active Now
@@ -148,13 +148,13 @@ export function Dashboard() {
                     strokeLinecap='round'
                     strokeLinejoin='round'
                     strokeWidth='2'
-                    className='h-4 w-4 text-muted-foreground'
+                    className='h-4 w-4 text-primary'
                   >
                     <path d='M22 12h-4l-3 9L9 3l-3 9H2' />
                   </svg>
                 </CardHeader>
                 <CardContent>
-                  <div className='text-2xl font-bold'>+573</div>
+                  <div className='text-2xl font-bold text-primary'>+573</div>
                   <p className='text-xs text-muted-foreground'>
                     +201 since last hour
                   </p>
@@ -181,7 +181,7 @@ export function Dashboard() {
                   <RecentSales />
                 </CardContent>
               </Card>
-            </div>
+            </div>ADMIN_AREA
           </TabsContent>
           <TabsContent value='analytics' className='space-y-4'>
             <Analytics />
